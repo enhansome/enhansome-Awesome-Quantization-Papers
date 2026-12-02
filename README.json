@@ -17,11 +17,11 @@
                 "id": 235860204,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T05:23:55Z",
-                "open_issues": 1596,
+                "last_commit": "2026-12-02T05:26:57Z",
+                "open_issues": 1599,
                 "owner": "deepspeedai",
                 "repo": "DeepSpeed",
-                "stars": 43382,
+                "stars": 43383,
                 "topics": [
                   "billion-parameters",
                   "compression",
@@ -56,7 +56,7 @@
                 "open_issues": 210,
                 "owner": "artidoro",
                 "repo": "qlora",
-                "stars": 11077,
+                "stars": 11074,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:27:06.705Z"
@@ -73,11 +73,11 @@
                 "id": 373674258,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T20:30:20Z",
-                "open_issues": 130,
+                "last_commit": "2026-12-01T23:02:45Z",
+                "open_issues": 128,
                 "owner": "bitsandbytes-foundation",
                 "repo": "bitsandbytes",
-                "stars": 8562,
+                "stars": 8563,
                 "topics": [
                   "llm",
                   "machine-learning",
@@ -179,7 +179,7 @@
                 "open_issues": 74,
                 "owner": "mit-han-lab",
                 "repo": "smoothquant",
-                "stars": 1709,
+                "stars": 1708,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:27:06.705Z"
@@ -1630,7 +1630,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:32:57.114Z",
+    "last_updated": "2026-12-02T16:23:00.975Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of papers related to neural network quantization in recent AI conferences and journals.",
