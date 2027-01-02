@@ -53,20 +53,20 @@ If you find this repo useful, please consider **★STARing** and feel free to sh
 
 ### Language Transformers
 
-* "ZeroQuant: Efficient and Affordable Post-Training Quantization for Large-Scale Transformers", NeurIPS, 2022. \[[paper](https://nips.cc/Conferences/2022/Schedule?showEvent=54407)] \[[code](https://github.com/microsoft/DeepSpeed) ⭐ 43,383 | 🐛 1,599 | 🌐 Python | 📅 2026-12-02] \[**`PTQ`**]
-* "QLoRA: Efficient Finetuning of Quantized LLMs", NeurIPS, 2023. \[[paper](https://neurips.cc/virtual/2023/poster/71815)] \[[code](https://github.com/artidoro/qlora) ⭐ 11,074 | 🐛 210 | 🌐 Jupyter Notebook | 📅 2024-06-10]
-* "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale", NeurIPS, 2022. \[[paper](https://arxiv.org/abs/2208.07339)] \[[code](https://github.com/timdettmers/bitsandbytes) ⭐ 8,563 | 🐛 128 | 🌐 Python | 📅 2026-12-01]
+* "ZeroQuant: Efficient and Affordable Post-Training Quantization for Large-Scale Transformers", NeurIPS, 2022. \[[paper](https://nips.cc/Conferences/2022/Schedule?showEvent=54407)] \[[code](https://github.com/microsoft/DeepSpeed) ⭐ 43,533 | 🐛 1,611 | 🌐 Python | 📅 2027-01-02] \[**`PTQ`**]
+* "QLoRA: Efficient Finetuning of Quantized LLMs", NeurIPS, 2023. \[[paper](https://neurips.cc/virtual/2023/poster/71815)] \[[code](https://github.com/artidoro/qlora) ⭐ 11,090 | 🐛 210 | 🌐 Jupyter Notebook | 📅 2024-06-10]
+* "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale", NeurIPS, 2022. \[[paper](https://arxiv.org/abs/2208.07339)] \[[code](https://github.com/timdettmers/bitsandbytes) ⭐ 8,585 | 🐛 163 | 🌐 Python | 📅 2026-12-14]
 * "BinaryBERT: Pushing the Limit of BERT Quantization", ACL, 2021. \[[paper](https://arxiv.org/abs/2012.15701)] \[[code](https://github.com/huawei-noah/Pretrained-Language-Model) ⭐ 3,168 | 🐛 108 | 🌐 Python | 📅 2024-01-22] \[**`Extreme`**]
 * "TernaryBERT: Distillation-aware Ultra-low Bit BERT", EMNLP, 2020. \[[paper](https://arxiv.org/abs/2009.12812)] \[[code](https://github.com/huawei-noah/Pretrained-Language-Model) ⭐ 3,168 | 🐛 108 | 🌐 Python | 📅 2024-01-22] \[**`Extreme`**]
-* "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers", ICLR, 2023. \[[papar](https://arxiv.org/abs/2210.17323)]  \[[code](https://github.com/IST-DASLab/gptq) ⭐ 2,404 | 🐛 27 | 🌐 Python | 📅 2024-03-27] \[**`PTQ`**]
-* "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models", ICML, 2023. \[[paper](https://arxiv.org/abs/2211.10438)] \[[code](https://github.com/mit-han-lab/smoothquant) ⭐ 1,708 | 🐛 74 | 🌐 Python | 📅 2024-07-12] \[**`PTQ`**]
-* "I-BERT: Integer-only BERT Quantization", ICML, 2021. \[[paper](https://proceedings.mlr.press/v139/kim21d.html)] \[[code](https://github.com/kssteven418/I-BERT) ⭐ 271 | 🐛 29 | 🌐 Python | 📅 2023-01-29]
-* "Understanding and Overcoming the Challenges of Efficient Transformer Quantization", EMNLP, 2021. \[[paper](https://arxiv.org/abs/2109.12948)] \[[code](https://github.com/qualcomm-ai-research/transformer-quantization) ⭐ 213 | 🐛 2 | 🌐 Python | 📅 2021-11-09]
+* "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers", ICLR, 2023. \[[papar](https://arxiv.org/abs/2210.17323)]  \[[code](https://github.com/IST-DASLab/gptq) ⭐ 2,412 | 🐛 27 | 🌐 Python | 📅 2024-03-27] \[**`PTQ`**]
+* "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models", ICML, 2023. \[[paper](https://arxiv.org/abs/2211.10438)] \[[code](https://github.com/mit-han-lab/smoothquant) ⭐ 1,707 | 🐛 74 | 🌐 Python | 📅 2024-07-12] \[**`PTQ`**]
+* "I-BERT: Integer-only BERT Quantization", ICML, 2021. \[[paper](https://proceedings.mlr.press/v139/kim21d.html)] \[[code](https://github.com/kssteven418/I-BERT) ⭐ 270 | 🐛 29 | 🌐 Python | 📅 2023-01-29]
+* "Understanding and Overcoming the Challenges of Efficient Transformer Quantization", EMNLP, 2021. \[[paper](https://arxiv.org/abs/2109.12948)] \[[code](https://github.com/qualcomm-ai-research/transformer-quantization) ⭐ 214 | 🐛 2 | 🌐 Python | 📅 2021-11-09]
 * "RPTQ: Reorder-based Post-training Quantization for Large Language Models", arXiv, 2023. \[[paper](https://arxiv.org/abs/2304.01089)] \[[code](https://github.com/hahnyuan/rptq4llm) ⭐ 201 | 🐛 7 | 🌐 Python | 📅 2023-05-17] \[**`PTQ`**]
 * "BiT: Robustly Binarized Multi-distilled Transformer", NeurIPS, 2022. \[[paper](https://nips.cc/Conferences/2022/Schedule?showEvent=55032)] \[[code](https://github.com/facebookresearch/bit) ⭐ 113 | 🐛 6 | 🌐 Python | 📅 2023-06-26] \[**`Extreme`**]
 * "BiBERT: Accurate Fully Binarized BERT", ICLR, 2022. \[[paper](https://openreview.net/forum?id=5xEgrl_5FAJ)] \[[code](https://github.com/htqin/BiBERT) ⭐ 88 | 🐛 3 | 🌐 Python | 📅 2026-09-11] \[**`Extreme`**]
 * "Outlier Suppression: Pushing the Limit of Low-bit Transformer Language Models", NeurIPS, 2022. [\[paper\]](https://arxiv.org/abs/2209.13325) \[[code](https://github.com/wimh966/outlier_suppression) ⭐ 50 | 🐛 0 | 🌐 Python | 📅 2022-10-05] \[**`PTQ`**]
-* "QIGen: Generating Efficient Kernels for Quantized Inference on Large Language Models", arXiv, 2023. \[[paper](https://arxiv.org/abs/2307.03738)] \[[code](https://github.com/IST-DASLab/QIGen) ⭐ 29 | 🐛 0 | 🌐 Python | 📅 2023-07-13]
+* "QIGen: Generating Efficient Kernels for Quantized Inference on Large Language Models", arXiv, 2023. \[[paper](https://arxiv.org/abs/2307.03738)] \[[code](https://github.com/IST-DASLab/QIGen) ⭐ 30 | 🐛 0 | 🌐 Python | 📅 2023-07-13]
 * "QuIP: 2-Bit Quantization of Large Language Models With Guarantees", NeurIPS, 2023. \[[paper](https://neurips.cc/virtual/2023/poster/69982)] \[[code](https://github.com/jerry-chee/QuIP) ⭐ 3 | 🐛 0 | 📅 2023-12-10] \[**`PTQ`**]
 * "CBQ: Cross-Block Quantization for Large Language Models", ICLR, 2025. \[[paper](https://iclr.cc/virtual/2025/poster/28924)]
 * "SpinQuant: LLM Quantization with Learned Rotations", ICLR, 2025. \[[paper](https://iclr.cc/virtual/2025/poster/28338)]
@@ -164,7 +164,7 @@ If you find this repo useful, please consider **★STARing** and feel free to sh
 ### Vision Transformers
 
 * "FQ-ViT: Post-Training Quantization for Fully Quantized Vision Transformer", IJCAI, 2022. \[[paper](https://arxiv.org/abs/2111.13824)]  \[[code](https://github.com/megvii-research/FQ-ViT) ⭐ 363 | 🐛 11 | 🌐 Python | 📅 2023-04-11]  \[**`PTQ`**]
-* "PTQ4ViT: Post-Training Quantization for Vision Transformers with Twin Uniform Quantization", ECCV, 2022. \[[paper](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136720190.pdf)] \[[code](https://github.com/hahnyuan/ptq4vit) ⭐ 246 | 🐛 19 | 🌐 Python | 📅 2022-07-19]  \[**`PTQ`**]
+* "PTQ4ViT: Post-Training Quantization for Vision Transformers with Twin Uniform Quantization", ECCV, 2022. \[[paper](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136720190.pdf)] \[[code](https://github.com/hahnyuan/ptq4vit) ⭐ 247 | 🐛 19 | 🌐 Python | 📅 2022-07-19]  \[**`PTQ`**]
 * "I-ViT: Integer-only Quantization for Efficient Vision Transformer Inference", ICCV, 2023. \[[paper](https://openaccess.thecvf.com/content/ICCV2023/papers/Li_I-ViT_Integer-only_Quantization_for_Efficient_Vision_Transformer_Inference_ICCV_2023_paper.pdf)] \[[code](https://github.com/zkkli/I-ViT) ⭐ 207 | 🐛 13 | 🌐 Python | 📅 2024-09-02]
 * "RepQ-ViT: Scale Reparameterization for Post-Training Quantization of Vision Transformers", ICCV, 2023. \[[paper](https://openaccess.thecvf.com/content/ICCV2023/papers/Li_RepQ-ViT_Scale_Reparameterization_for_Post-Training_Quantization_of_Vision_Transformers_ICCV_2023_paper.pdf)] \[[code](https://github.com/zkkli/RepQ-ViT) ⭐ 147 | 🐛 8 | 🌐 Python | 📅 2024-01-10] \[**`PTQ`**]
 * "Patch Similarity Aware Data-Free Quantization for Vision Transformers", ECCV, 2022. \[[paper](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136710154.pdf)] \[[code](https://github.com/zkkli/psaq-vit) ⭐ 125 | 🐛 3 | 🌐 Python | 📅 2022-12-22]  \[**`PTQ`**]
@@ -237,15 +237,15 @@ If you find this repo useful, please consider **★STARing** and feel free to sh
 
 * "8-bit Optimizers via Block-wise Quantization", ICLR, 2022. \[[paper](https://openreview.net/forum?id=shpkpVXzo3h)] \[[code](https://github.com/facebookresearch/bitsandbytes) ⚠️ Archived]
 * "HAWQ-V3: Dyadic Neural Network Quantization", ICML, 2021. \[[paper](https://proceedings.mlr.press/v139/yao21a.html)] \[[code](https://github.com/Zhen-Dong/HAWQ) ⭐ 466 | 🐛 26 | 🌐 Python | 📅 2023-05-15] \[**`MP`**]
-* "HAQ: Hardware-Aware Automated Quantization with Mixed Precision", CVPR, 2019. \[[paper](https://openaccess.thecvf.com/content_CVPR_2019/papers/Wang_HAQ_Hardware-Aware_Automated_Quantization_With_Mixed_Precision_CVPR_2019_paper.pdf)] \[[code](https://github.com/mit-han-lab/haq) ⭐ 411 | 🐛 19 | 🌐 Python | 📅 2021-02-26] \[**`MP`**]
+* "HAQ: Hardware-Aware Automated Quantization with Mixed Precision", CVPR, 2019. \[[paper](https://openaccess.thecvf.com/content_CVPR_2019/papers/Wang_HAQ_Hardware-Aware_Automated_Quantization_With_Mixed_Precision_CVPR_2019_paper.pdf)] \[[code](https://github.com/mit-han-lab/haq) ⭐ 412 | 🐛 19 | 🌐 Python | 📅 2021-02-26] \[**`MP`**]
 * "BRECQ: Pushing the Limit of Post-Training Quantization by Block Reconstruction", ICLR, 2021. \[[paper](https://openreview.net/forum?id=POWv6hDd9XH)] \[[code](https://github.com/yhhhli/BRECQ) ⭐ 306 | 🐛 29 | 🌐 Python | 📅 2021-08-01]  \[**`PTQ`**]
-* "ZeroQ: A Novel Zero Shot Quantization Framework", CVPR, 2020. \[[paper](http://openaccess.thecvf.com/content_CVPR_2020/html/Cai_ZeroQ_A_Novel_Zero_Shot_Quantization_Framework_CVPR_2020_paper.html)] \[[code](https://github.com/amirgholami/ZeroQ) ⭐ 281 | 🐛 17 | 🌐 Python | 📅 2023-12-08]  \[**`PTQ`**]
+* "ZeroQ: A Novel Zero Shot Quantization Framework", CVPR, 2020. \[[paper](http://openaccess.thecvf.com/content_CVPR_2020/html/Cai_ZeroQ_A_Novel_Zero_Shot_Quantization_Framework_CVPR_2020_paper.html)] \[[code](https://github.com/amirgholami/ZeroQ) ⭐ 280 | 🐛 17 | 🌐 Python | 📅 2023-12-08]  \[**`PTQ`**]
 * "ActNN: Reducing Training Memory Footprint via 2-Bit Activation Compressed Training", ICML, 2021. \[[paper](https://proceedings.mlr.press/v139/chen21z.html)] \[[code](https://github.com/ucbrise/actnn) ⭐ 200 | 🐛 8 | 🌐 Python | 📅 2022-12-22]
-* "FP8 Quantization: The Power of the Exponent", NeurIPS, 2022. \[[paper](https://nips.cc/Conferences/2022/Schedule?showEvent=53073)] \[[code](https://github.com/qualcomm-ai-research/fp8-quantization) ⭐ 173 | 🐛 6 | 🌐 Python | 📅 2023-03-09]
+* "FP8 Quantization: The Power of the Exponent", NeurIPS, 2022. \[[paper](https://nips.cc/Conferences/2022/Schedule?showEvent=53073)] \[[code](https://github.com/qualcomm-ai-research/fp8-quantization) ⭐ 172 | 🐛 6 | 🌐 Python | 📅 2023-03-09]
 * "Permute, Quantize, and Fine-tune: Efficient Compression of Neural Networks.", CVPR, 2021. \[[paper](https://arxiv.org/abs/2010.15703)] \[[code](https://github.com/uber-research/permute-quantize-finetune) ⭐ 146 | 🐛 2 | 🌐 Python | 📅 2021-08-14]
 * "Nonuniform-to-Uniform Quantization: Towards Accurate Quantization via Generalized Straight-Through Estimation", CVPR, 2022. \[[paper](https://arxiv.org/abs/2111.14826)] \[[code](https://github.com/liuzechun/Nonuniform-to-Uniform-Quantization) ⭐ 141 | 🐛 6 | 🌐 Python | 📅 2022-04-28] \[**`Non-uniform`**]
-* "Optimal Brain Compression: A Framework for Accurate Post-Training Quantization and Pruning", NeurIPS, 2022. \[[paper](https://nips.cc/Conferences/2022/Schedule?showEvent=53412)] \[[code](https://github.com/ist-daslab/obc) ⭐ 137 | 🐛 4 | 🌐 Python | 📅 2023-07-11]  \[**`PTQ`**]
-* "QDrop: Randomly Dropping Quantization for Extremely Low-bit Post-Training Quantization", ICLR, 2022. \[[paper](https://openreview.net/forum?id=ySQH0oDyp7)] \[[code](https://github.com/wimh966/QDrop) ⭐ 136 | 🐛 0 | 🌐 Python | 📅 2025-09-23]  \[**`PTQ`**]
+* "Optimal Brain Compression: A Framework for Accurate Post-Training Quantization and Pruning", NeurIPS, 2022. \[[paper](https://nips.cc/Conferences/2022/Schedule?showEvent=53412)] \[[code](https://github.com/ist-daslab/obc) ⭐ 135 | 🐛 4 | 🌐 Python | 📅 2023-07-11]  \[**`PTQ`**]
+* "QDrop: Randomly Dropping Quantization for Extremely Low-bit Post-Training Quantization", ICLR, 2022. \[[paper](https://openreview.net/forum?id=ySQH0oDyp7)] \[[code](https://github.com/wimh966/QDrop) ⭐ 135 | 🐛 0 | 🌐 Python | 📅 2025-09-23]  \[**`PTQ`**]
 * "SQuant: On-the-Fly Data-Free Quantization via Diagonal Hessian Approximation", ICLR, 2022. \[[paper](https://openreview.net/forum?id=JXhROKNZzOc)] \[[code](https://github.com/clevercool/SQuant) ⭐ 130 | 🐛 1 | 🌐 Python | 📅 2022-09-27]  \[**`PTQ`**]
 * "Network Quantization with Element-wise Gradient Scaling", CVPR, 2021. \[[paper](https://arxiv.org/abs/2104.00903)] \[[code](https://github.com/cvlab-yonsei/EWGS) ⭐ 97 | 🐛 7 | 🌐 Python | 📅 2023-07-14]
 * "Overcoming Oscillations in Quantization-Aware Training", ICML, 2022. \[[paper](https://proceedings.mlr.press/v162/nagel22a/nagel22a.pdf)] \[[code](https://github.com/qualcomm-ai-research/oscillations-qat) ⭐ 81 | 🐛 5 | 🌐 Python | 📅 2022-07-21]
@@ -359,7 +359,7 @@ If you find this repo useful, please consider **★STARing** and feel free to sh
 
 #### Super Resolution
 
-* "Toward Accurate Post-Training Quantization for Image Super Resolution", CVPR, 2023. \[[paper](https://openaccess.thecvf.com/content/CVPR2023/papers/Tu_Toward_Accurate_Post-Training_Quantization_for_Image_Super_Resolution_CVPR_2023_paper.pdf)] \[[code](https://github.com/huawei-noah/Efficient-Computing/tree/master/Quantization/PTQ4SR) ⭐ 1,303 | 🐛 28 | 🌐 Jupyter Notebook | 📅 2024-11-05]  \[**`PTQ`**]
+* "Toward Accurate Post-Training Quantization for Image Super Resolution", CVPR, 2023. \[[paper](https://openaccess.thecvf.com/content/CVPR2023/papers/Tu_Toward_Accurate_Post-Training_Quantization_for_Image_Super_Resolution_CVPR_2023_paper.pdf)] \[[code](https://github.com/huawei-noah/Efficient-Computing/tree/master/Quantization/PTQ4SR) ⭐ 1,299 | 🐛 28 | 🌐 Jupyter Notebook | 📅 2024-11-05]  \[**`PTQ`**]
 * "CADyQ: Content-Aware Dynamic Quantization for Image Super-Resolution
   ", ECCV, 2022. \[[paper](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136670360.pdf)] \[[code](https://github.com/cheeun/cadyq) ⭐ 61 | 🐛 1 | 🌐 Python | 📅 2022-08-19]
 * "PAMS: Quantized Super-Resolution via Parameterized Max Scale", ECCV, 2020. \[[paper](https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123700562.pdf)] \[[code](https://github.com/colorjam/PAMS) ⭐ 60 | 🐛 8 | 🌐 Python | 📅 2021-12-27]
@@ -376,7 +376,7 @@ If you find this repo useful, please consider **★STARing** and feel free to sh
 
 #### Point Cloud
 
-* "BiPointNet: Binary Neural Network for Point Clouds", ICLR, 2021. \[[paper](https://openreview.net/forum?id=9QLRCVysdlO)]  \[[code](https://github.com/htqin/BiPointNet) ⭐ 77 | 🐛 5 | 🌐 Python | 📅 2026-09-11] \[**`Extreme`**]
+* "BiPointNet: Binary Neural Network for Point Clouds", ICLR, 2021. \[[paper](https://openreview.net/forum?id=9QLRCVysdlO)]  \[[code](https://github.com/htqin/BiPointNet) ⭐ 78 | 🐛 5 | 🌐 Python | 📅 2026-09-11] \[**`Extreme`**]
 * "LiDAR-PTQ: Post-Training Quantization for Point Cloud 3D Object Detection", ICLR, 2024. \[[paper](https://openreview.net/forum?id=0d1gQI114C)]  \[**`PTQ`**]
 * "Binarizing Sparse Convolutional Networks for Efficient Point Cloud Analysis", arXiv, 2023. \[[paper](https://arxiv.org/abs/2303.15493)] \[**`Extreme`**]
 
@@ -388,9 +388,9 @@ If you find this repo useful, please consider **★STARing** and feel free to sh
 
 * Online Resources:
   * [MQBench (Benchmark)](http://mqbench.tech/)
-  * [Awesome Model Quantization (GitHub)](https://github.com/htqin/awesome-model-quantization) ⭐ 2,475 | 🐛 6 | 📅 2026-11-16
-  * [Awesome Transformer Attention (GitHub)](https://github.com/cmhungsteve/Awesome-Transformer-Attention) ⭐ 5,048 | 🐛 24 | 📅 2024-07-30
+  * [Awesome Model Quantization (GitHub)](https://github.com/htqin/awesome-model-quantization) ⭐ 2,488 | 🐛 9 | 📅 2026-11-16
+  * [Awesome Transformer Attention (GitHub)](https://github.com/cmhungsteve/Awesome-Transformer-Attention) ⭐ 5,053 | 🐛 24 | 📅 2024-07-30
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._

@@ -17,11 +17,11 @@
                 "id": 235860204,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T05:26:57Z",
-                "open_issues": 1599,
+                "last_commit": "2027-01-02T01:28:33Z",
+                "open_issues": 1611,
                 "owner": "deepspeedai",
                 "repo": "DeepSpeed",
-                "stars": 43383,
+                "stars": 43533,
                 "topics": [
                   "billion-parameters",
                   "compression",
@@ -56,7 +56,7 @@
                 "open_issues": 210,
                 "owner": "artidoro",
                 "repo": "qlora",
-                "stars": 11074,
+                "stars": 11090,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:27:06.705Z"
@@ -73,11 +73,11 @@
                 "id": 373674258,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T23:02:45Z",
-                "open_issues": 128,
+                "last_commit": "2026-12-14T14:34:25Z",
+                "open_issues": 163,
                 "owner": "bitsandbytes-foundation",
                 "repo": "bitsandbytes",
-                "stars": 8563,
+                "stars": 8585,
                 "topics": [
                   "llm",
                   "machine-learning",
@@ -158,7 +158,7 @@
                 "open_issues": 27,
                 "owner": "IST-DASLab",
                 "repo": "gptq",
-                "stars": 2404,
+                "stars": 2412,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:27:06.705Z"
@@ -179,7 +179,7 @@
                 "open_issues": 74,
                 "owner": "mit-han-lab",
                 "repo": "smoothquant",
-                "stars": 1708,
+                "stars": 1707,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:27:06.705Z"
@@ -200,7 +200,7 @@
                 "open_issues": 29,
                 "owner": "kssteven418",
                 "repo": "I-BERT",
-                "stars": 271,
+                "stars": 270,
                 "topics": [
                   "bert",
                   "efficient-model",
@@ -229,7 +229,7 @@
                 "open_issues": 2,
                 "owner": "Qualcomm-AI-research",
                 "repo": "transformer-quantization",
-                "stars": 213,
+                "stars": 214,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:27:06.705Z"
@@ -337,7 +337,7 @@
                 "open_issues": 0,
                 "owner": "IST-DASLab",
                 "repo": "QIGen",
-                "stars": 29,
+                "stars": 30,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:27:06.705Z"
@@ -413,7 +413,7 @@
                 "open_issues": 19,
                 "owner": "hahnyuan",
                 "repo": "PTQ4ViT",
-                "stars": 246,
+                "stars": 247,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:27:06.705Z"
@@ -597,7 +597,7 @@
                 "open_issues": 12,
                 "owner": "facebookresearch",
                 "repo": "bitsandbytes",
-                "stars": 778,
+                "stars": 777,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:27:06.705Z"
@@ -653,7 +653,7 @@
                 "open_issues": 19,
                 "owner": "mit-han-lab",
                 "repo": "haq",
-                "stars": 411,
+                "stars": 412,
                 "topics": [
                   "automl",
                   "efficient-model",
@@ -700,7 +700,7 @@
                 "open_issues": 17,
                 "owner": "amirgholami",
                 "repo": "ZeroQ",
-                "stars": 281,
+                "stars": 280,
                 "topics": [
                   "compression",
                   "efficient-model",
@@ -748,7 +748,7 @@
                 "open_issues": 6,
                 "owner": "Qualcomm-AI-research",
                 "repo": "FP8-quantization",
-                "stars": 173,
+                "stars": 172,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:27:06.705Z"
@@ -815,7 +815,7 @@
                 "open_issues": 4,
                 "owner": "IST-DASLab",
                 "repo": "OBC",
-                "stars": 137,
+                "stars": 135,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:27:06.705Z"
@@ -836,7 +836,7 @@
                 "open_issues": 0,
                 "owner": "wimh966",
                 "repo": "QDrop",
-                "stars": 136,
+                "stars": 135,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:27:06.705Z"
@@ -1461,7 +1461,7 @@
                     "open_issues": 28,
                     "owner": "huawei-noah",
                     "repo": "Efficient-Computing",
-                    "stars": 1303,
+                    "stars": 1299,
                     "topics": [
                       "binary-neural-networks",
                       "knowledge-distillation",
@@ -1606,7 +1606,7 @@
                     "open_issues": 5,
                     "owner": "htqin",
                     "repo": "BiPointNet",
-                    "stars": 77,
+                    "stars": 78,
                     "topics": [
                       "3d-point-clouds",
                       "binary-neural-networks",
@@ -1630,7 +1630,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T16:23:00.975Z",
+    "last_updated": "2027-01-02T01:33:59.743Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of papers related to neural network quantization in recent AI conferences and journals.",
@@ -1642,7 +1642,7 @@
       "open_issues": 8,
       "owner": "Zhen-Dong",
       "repo": "Awesome-Quantization-Papers",
-      "stars": 856,
+      "stars": 860,
       "topics": [
         "awesome-list",
         "diffusion-models",
